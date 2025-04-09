@@ -1,6 +1,6 @@
 # Bienvenido a la Wiki Oficial del Proyecto Orden con MIMO 📚
 
-## Bienvenido a la documentación oficial del frontend de **Orden con MIMO**, una aplicación de organización personal basada en el método MIMO (Mírate, Imagina, Muévete, Ordena) con temática de reino fantástico.**.
+## ¡Descubre toda la documentación sobre el proyecto **Orden con MIMO**, una aplicación basada en el método MIMO: **Mírate, Imagina, Muévete, Ordena**.
 
 ## 🌟 Contenido de la Wiki
 
@@ -17,6 +17,3 @@
 ## 📝 Seguimiento
 ### [Diario de Desarrollo](https://github.com/AnaBHernandez/orden-con-mimo/wiki/Diario-de-Desarrollo)
 ### [Problemas y Soluciones](https://github.com/AnaBHernandez/orden-con-mimo/wiki/Problemas%E2%80%90Soluciones)
-
----
-
