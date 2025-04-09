@@ -1,4 +1,4 @@
-# 📘 Diario de Desarrollo
+# 📘 Diario de Desarrollo Fronten
 Este documento registra el progreso diario y los hitos alcanzados durante el desarrollo del proyecto.
 
 ## 📅 9 de abril de 2025
