@@ -1,4 +1,4 @@
-# 🏗️ Arquitectura del Sistema
+# 🏗️ Arquitectura del Sistema Fronten
 
 Este documento describe la estructura y organización del sistema tras la separación de los componentes frontend.
 
