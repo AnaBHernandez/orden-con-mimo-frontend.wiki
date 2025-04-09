@@ -1,4 +1,4 @@
-# 🚀 Problemas y Soluciones
+# 🚀 Problemas y Soluciones Fronted
 Este documento registra los problemas encontrados durante el desarrollo y las soluciones implementadas.
 
 ## 🏗️ Restructuración del Proyecto
