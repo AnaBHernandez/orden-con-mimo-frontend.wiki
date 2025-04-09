@@ -12,7 +12,7 @@
 ### [Arquitectura del Sistema](https://github.com/AnaBHernandez/orden-con-mimo-frontend/wiki/Arquitectura-del-Sistema-Fronten)
 
 ## 📊 Gestión del Proyecto
-### [Organización en Jira](https://github.com/AnaBHernandez/orden-con-mimo/wiki/Jira)
+### [Organización en Jira]()
 
 ## 📝 Seguimiento
 ### [Diario de Desarrollo](https://github.com/AnaBHernandez/orden-con-mimo-frontend/wiki/Diario-de-Desarrollo-Fronten)
