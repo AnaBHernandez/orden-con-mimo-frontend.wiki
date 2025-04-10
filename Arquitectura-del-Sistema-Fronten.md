@@ -61,15 +61,15 @@ El frontend se estructura de la siguiente manera:
 - 📥 El backend procesa las peticiones y devuelve respuestas JSON.
 - ⚙️ Los servicios implementan la lógica de negocio.
 - 💽 Los repositorios gestionan la persistencia.
-
 ---
 
+```
 ## 📊 Diagrama de Arquitectura
 +-------------+         +---------------+         +------------------+
 | HTML/CSS/JS | <---->  |   API REST    | <---->  | H2 (en memoria)  |
 | Bootstrap 5 |  HTTP   |   Spring Boot |  JPA    |                  |
 +-------------+         +---------------+         +------------------+
-
+```
 
 ---
 
