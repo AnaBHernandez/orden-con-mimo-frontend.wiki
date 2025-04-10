@@ -65,12 +65,71 @@ El frontend se estructura de la siguiente manera:
 
 ```
 ## 📊 Diagrama de Arquitectura
-+-------------+         +---------------+         +------------------+
-| HTML/CSS/JS | <---->  |   API REST    | <---->  | H2 (en memoria)  |
-| Bootstrap 5 |  HTTP   |   Spring Boot |  JPA    |                  |
-+-------------+         +---------------+         +------------------+
++---------------------+         +---------------------+         +------------------+
+|    FRONTEND         |         |     BACKEND         |         |    BASE DATOS    |
+| (Puerto 8081)       |  HTTP   | (Puerto 8080)       |  JPA    |                  |
++---------------------+         +---------------------+         +------------------+
+| Thymeleaf Templates | <-----> |    API REST         | <-----> | H2 (en memoria)  |
+| HTML/CSS            |  REST   |    Spring Boot      |         |                  |
+| JavaScript          |         |    Controladores    |         |                  |
+| Bootstrap           |         |    Servicios        |         |                  |
++---------------------+         +---------------------+         +------------------+
 ```
+```
+📊 Diagrama de Arquitectura Detallado Fronten
++------------------------------------------+
+|           FRONTEND (Puerto 8081)         |
++------------------------------------------+
+|                                          |
+| +------------------+                     |
+| | Controladores    |                     |
+| | Thymeleaf        |                     |
+| |                  |                     |
+| | - HomeController |                     |
+| | - TareaController|                     |
+| | - EspacioController                    |
+| +--------+---------+                     |
+|          |                               |
+|          v                               |
+| +------------------+                     |
+| | Vistas Thymeleaf |                     |
+| |                  |                     |
+| | - index.html     |                     |
+| | - tarea/*.html   |                     |
+| | - espacio/*.html |                     |
+| +--------+---------+                     |
+|          |                               |
+|          v                               |
+| +------------------+                     |
+| | JavaScript       |                     |
+| |                  |                     |
+| | - comun/         |                     |
+| |   - app.js       |                     |
+| |   - config.js    |                     |
+| | - tarea/         |                     |
+| |   - tarea.js     |                     |
+| | - espacio/       |                     |
+| |   - espacio.js   |                     |
+| +--------+---------+                     |
+|          |                               |
+|          v                               |
+| +------------------+     +-------------+ |
+| | CSS              |     | Imágenes    | |
+| |                  |     |             | |
+| | - mimo-theme.css |     | - logo      | |
+| | - bootstrap      |     | - iconos    | |
+| +------------------+     +-------------+ |
+|                                          |
++------------------+---------------------+-+
+                   |                     |
+                   |   HTTP Requests     |
+                   v                     v
+         +------------------+    +------------------+
+         | Puerto 8080      |    | API REST         |
+         | (Backend)        |    | Backend          |
+         +------------------+    +------------------+
 
+```
 ---
 
 ## 🌐 Endpoints de la API
