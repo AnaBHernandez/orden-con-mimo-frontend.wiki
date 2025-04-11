@@ -170,7 +170,6 @@ public class TareaController {
     }
 }
 
-```
 
 
 ### ❌ 3. Para el Conflicto de Git:
@@ -180,6 +179,7 @@ Resolver conflictos si los hay (en este caso, solo afectó al README.md)
 Completar el merge editando el mensaje de commit en el editor
 Continuar con git add . y git commit -m "mensaje" para los cambios propios
 Finalmente, git push origin main para subir todos los cambios
+
 
 ## 📚 Lecciones Aprendidas
 - 📚 Configuración Thymeleaf:
