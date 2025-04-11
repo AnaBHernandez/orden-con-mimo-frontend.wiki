@@ -111,24 +111,23 @@ Este documento registra los problemas encontrados durante el desarrollo y las so
 - 📚 Pruebas de integración temprana: Validar la comunicación entre componentes desde las fases iniciales del desarrollo.
 
 # 🚀 Problemas Encontrados
-1. Error de Renderizado de Plantillas Thymeleaf
-
+### ❌ Error de Renderizado de Plantillas Thymeleaf
 ### ❌ Problema: El controlador TareaController.java retornaba la vista tarea/index pero Spring no podía encontrarla.
 Error Específico: No static resource tarea/index - Spring estaba buscando la plantilla como recurso estático en vez de como plantilla Thymeleaf.
 Causa: Configuración incorrecta de Thymeleaf - Spring estaba usando InternalResourceViewResolver en lugar de ThymeleafViewResolver.
 
-2. Error de Vista Circular
+### ❌ Error de Vista Circular
 Problema: Al intentar usar una vista simple como tareas obteníamos un error de vista circular.
 Error Específico: Circular view path [tareas]: would dispatch back to the current handler URL [/tareas] again.
 Causa: Spring interpretaba el nombre de la vista como una ruta relativa en vez de como una plantilla Thymeleaf.
 
-3. Conflictos de Git al Intentar Subir Cambios
+### ❌ Conflictos de Git al Intentar Subir Cambios
 Problema: Al intentar hacer push, Git rechazó los cambios porque el repositorio remoto tenía cambios que no estaban en el local.
 Error Específico: Updates were rejected because the remote contains work that you do not have locally.
 Causa: Cambios realizados por otros desarrolladores o desde otra ubicación que no estaban en tu repositorio local.
 
 ### ✅ Soluciones Aplicadas
-1. Para el Problema de Thymeleaf:
+### ❌ 1. Para el Problema de Thymeleaf:
 Solución Propuesta: Crear una clase de configuración explícita para Thymeleaf.
 
 ```
@@ -157,8 +156,9 @@ public class ThymeleafConfig {
         return viewResolver;
     }
 }
+```
 
-2. Para el Error de Vista Circular:
+### ❌ 2. Para el Error de Vista Circular:
 Solución Propuesta: Cambiar la estructura de carpetas y asegurarse de que el controlador devuelva una ruta que claramente no coincide con el mapping URL:
 @Controller
 @RequestMapping("/tareas")
@@ -169,9 +169,11 @@ public class TareaController {
         return "tareas/lista";  // Usar un nombre claro de plantilla que no coincida con la URL
     }
 }
+
 ```
 
-3. Para el Conflicto de Git:
+
+### ❌ 3. Para el Conflicto de Git:
 Solución Aplicada: Realizar un pull para obtener los cambios remotos y luego hacer merge:
 git pull origin main - Obtener cambios remotos
 Resolver conflictos si los hay (en este caso, solo afectó al README.md)
