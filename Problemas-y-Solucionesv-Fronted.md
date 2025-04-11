@@ -109,3 +109,93 @@ Este documento registra los problemas encontrados durante el desarrollo y las so
 - 📚 Documentación continua: Actualizar la documentación en paralelo a los cambios de código para mantener la coherencia.
 - 📚 Gestión ágil del cambio: Adaptar la metodología y herramientas para responder rápidamente a cambios de requisitos.
 - 📚 Pruebas de integración temprana: Validar la comunicación entre componentes desde las fases iniciales del desarrollo.
+
+# 🚀 Problemas Encontrados
+1. Error de Renderizado de Plantillas Thymeleaf
+
+### ❌ Problema: El controlador TareaController.java retornaba la vista tarea/index pero Spring no podía encontrarla.
+Error Específico: No static resource tarea/index - Spring estaba buscando la plantilla como recurso estático en vez de como plantilla Thymeleaf.
+Causa: Configuración incorrecta de Thymeleaf - Spring estaba usando InternalResourceViewResolver en lugar de ThymeleafViewResolver.
+
+2. Error de Vista Circular
+Problema: Al intentar usar una vista simple como tareas obteníamos un error de vista circular.
+Error Específico: Circular view path [tareas]: would dispatch back to the current handler URL [/tareas] again.
+Causa: Spring interpretaba el nombre de la vista como una ruta relativa en vez de como una plantilla Thymeleaf.
+
+3. Conflictos de Git al Intentar Subir Cambios
+Problema: Al intentar hacer push, Git rechazó los cambios porque el repositorio remoto tenía cambios que no estaban en el local.
+Error Específico: Updates were rejected because the remote contains work that you do not have locally.
+Causa: Cambios realizados por otros desarrolladores o desde otra ubicación que no estaban en tu repositorio local.
+
+### ✅ Soluciones Aplicadas
+1. Para el Problema de Thymeleaf:
+Solución Propuesta: Crear una clase de configuración explícita para Thymeleaf.
+
+```
+@Configuration
+public class ThymeleafConfig {
+    @Bean
+    public SpringResourceTemplateResolver templateResolver() {
+        SpringResourceTemplateResolver templateResolver = new SpringResourceTemplateResolver();
+        templateResolver.setPrefix("classpath:/templates/");
+        templateResolver.setSuffix(".html");
+        templateResolver.setCharacterEncoding("UTF-8");
+        templateResolver.setCacheable(false);
+        return templateResolver;
+    }
+    @Bean
+    public SpringTemplateEngine templateEngine() {
+        SpringTemplateEngine templateEngine = new SpringTemplateEngine();
+        templateEngine.setTemplateResolver(templateResolver());
+        return templateEngine;
+    }
+    @Bean
+    public ThymeleafViewResolver thymeleafViewResolver() {
+        ThymeleafViewResolver viewResolver = new ThymeleafViewResolver();
+        viewResolver.setTemplateEngine(templateEngine());
+        viewResolver.setCharacterEncoding("UTF-8");
+        return viewResolver;
+    }
+}
+
+2. Para el Error de Vista Circular:
+Solución Propuesta: Cambiar la estructura de carpetas y asegurarse de que el controlador devuelva una ruta que claramente no coincide con el mapping URL:
+@Controller
+@RequestMapping("/tareas")
+public class TareaController {
+    @GetMapping
+    public String index(Model model) {
+        model.addAttribute("mensaje", "Lista de Tareas");
+        return "tareas/lista";  // Usar un nombre claro de plantilla que no coincida con la URL
+    }
+}
+```
+
+3. Para el Conflicto de Git:
+Solución Aplicada: Realizar un pull para obtener los cambios remotos y luego hacer merge:
+git pull origin main - Obtener cambios remotos
+Resolver conflictos si los hay (en este caso, solo afectó al README.md)
+Completar el merge editando el mensaje de commit en el editor
+Continuar con git add . y git commit -m "mensaje" para los cambios propios
+Finalmente, git push origin main para subir todos los cambios
+
+## 📚 Lecciones Aprendidas
+- 📚 Configuración Thymeleaf:
+Spring Boot configura automáticamente Thymeleaf, pero a veces es necesario ser explícito con la configuración.
+Las plantillas deben estar en src/main/resources/templates/ para ser detectadas correctamente.
+Usar estructuras de carpetas claras para evitar confusiones entre rutas URL y nombres de plantillas.
+Estrategias Git:
+
+- 📚 Hacer git pull regularmente para mantener tu repositorio actualizado.
+Considerar usar ramas de trabajo separadas para características específicas.
+Documentar los problemas pendientes cuando se hacen commits con trabajo en progreso.
+
+### 🎯 Estado Actual y Próximos Pasos
+
+📌 **Estado Actual: Se ha implementado la estructura para comunicación API con mock en frontend, pero hay problemas con la resolución de plantillas Thymeleaf.
+
+## 📂 Próximos Pasos:
+- ✔️ Implementar la configuración Thymeleaf propuesta
+- ✔️ Verificar la estructura de carpetas para las plantillas
+- ✔️ Probar el funcionamiento de las plantillas existentes
+- ✔️ Continuar con la implementación de las funcionalidades restantes
