@@ -1,4 +1,4 @@
-# 📘 Diario de Desarrollo Fronten
+# 📘 Diario de Desarrollo Frontend
 Este documento registra el progreso diario y los hitos alcanzados durante el desarrollo del proyecto.
 
 ## 📅 9 de abril de 2025
@@ -13,7 +13,7 @@ Este documento registra el progreso diario y los hitos alcanzados durante el des
 + Organización por componentes en frontend similar al backend
 ```
 
-🛠️ **Estructura del Frontend**
+### 🛠️ Estructura del Frontend
 ```
 src/
 ├── main/
@@ -45,7 +45,7 @@ src/
 │               └── index.html
 ```
 
-📊 **Progreso**
+### 📊 Progreso
 ```
 OCM-12 (TareaRestController): [████████████████████] 100%
 OCM-13 (EspacioRestController): [████████████████████] 100%
@@ -55,18 +55,53 @@ OCM-16 (Tema Reino MIMO): [█████████░░░░░░░░�
 OCM-17 (Comunicación API): [░░░░░░░░░░░░░░░░░░░░] 0%
 ```
 
-📝 **Próximos Pasos**
+### 📝 Próximos Pasos
 - 🎨 Completar implementación del tema Reino MIMO en frontend (OCM-16)
 - 🔄 Implementar comunicación frontend-backend (OCM-17)
 - 📱 Desarrollar interfaces de gestión de tareas
 - 📱 Desarrollar interfaces de gestión de espacios
 
-🏆 **Hitos Alcanzados**
+### 🏆 Hitos Alcanzados
 - ✅ Backend completo con APIs REST funcionales
 - ✅ Estructura frontend establecida
 - ✅ Configuración de comunicación cross-origin completada
 
-📈 **Notas Técnicas**
+### 📈 Notas Técnicas
 - La organización por componentes funcionales mejora la cohesión del código.
 - La separación clara entre frontend y backend facilita el desarrollo paralelo.
 - El enfoque en completar primero el backend ha resultado efectivo.
+
+## 📅 17 de abril de 2025
+
+### ✨ Logros del Día
+```diff
++ Corrección de tests del frontend para manejar controlador MVC en lugar de REST
++ Aumento de cobertura de tests de 36.48% a 44.64%
++ Mapeo correcto entre campos "titulo" (frontend) y "nombre" (backend)
++ Verificación exitosa de comunicación entre frontend (8081) y backend (8082)
++ Implementación correcta de servicio de API para tareas
+```
+
+### 🧪 Cambios Implementados
+- ✅ Corrección de TareaControllerTest para verificar vistas y redirecciones
+- ✅ Actualización de TareaApiService para comunicarse con backend en puerto 8082
+- ✅ Implementación de mapeo de campos entre frontend (titulo) y backend (nombre)
+- ✅ Solución de errores en la creación y listado de tareas
+
+### 🔧 Problemas Resueltos
+- ✅ Error en tests que esperaban respuestas REST en lugar de vistas MVC
+- ✅ Incompatibilidad de campos entre modelos de frontend y backend
+- ✅ Comunicación CORS establecida correctamente entre aplicaciones
+
+### 📊 Progreso
+```
+- Cobertura frontend: [██████████░░░░░░░░░░] 44.64%
+- Comunicación F/B: [████████████████████] 100%
+- Frontend tareas CRUD: [██████████████░░░░] 70%
+```
+
+### 📝 Próximos Pasos
+- 📈 Aumentar cobertura de pruebas en frontend para alcanzar 70%
+- 🔄 Implementar funcionalidad de edición de tareas
+- 🔄 Implementar funcionalidad de eliminación de tareas
+- 🎨 Mejorar visualización del tema Reino MIMO en las tareas según categoría
