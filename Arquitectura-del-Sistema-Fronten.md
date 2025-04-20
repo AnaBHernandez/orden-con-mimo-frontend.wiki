@@ -148,13 +148,13 @@ Organizado en capas de presentación y funcionalidad:
 
 
 ```
-TORRE DEL SALÓN REAL (8081)
+FRONTEND (8081)
         |
-        | Peticiones HTTP (Mensajeros)
+        | Peticiones HTTP
         ▼
-TORRE DEL CONSEJO (8082)
+BACKEND (8082)
         |
         | Acceso a Datos (JPA)
         ▼
-      GRAN ARCHIVO (H2)
+BASE DE DATOS (H2)
 ```
