@@ -1,91 +1,110 @@
-# 🧭 Visión General del Proyecto Frontend
+# 🖼️ Visión General del Frontend - Orden con MIMO
+
+Este documento proporciona una visión general del componente frontend del proyecto Orden con MIMO, que implementa visualmente el método MIMO.
 
 ## 🎯 Propósito
 
-El proyecto **"Orden con MIMO"** en su componente frontend (la "Torre del Salón Real" del reino) tiene como objetivo proporcionar una interfaz intuitiva y atractiva para los usuarios, facilitando la interacción con el sistema de gestión de tareas y espacios. La aplicación utiliza **HTML**, **CSS** y **JavaScript** para implementar la temática del Reino MIMO y ofrecer una experiencia de usuario envolvente.
+El frontend de Orden con MIMO tiene como objetivo principal:
 
----
+1. Proporcionar una interfaz de usuario intuitiva y atractiva para gestionar tareas y espacios según el método MIMO.
+2. Implementar visualmente las cuatro categorías MIMO con sus colores distintivos.
+3. Facilitar la organización de tareas en espacios específicos.
+4. Comunicarse eficientemente con el backend para persistir y recuperar datos.
 
-## ✅ Objetivos Principales
+## 🏛️ Arquitectura
 
-1. **Materializar la metáfora del Reino MIMO**: Crear una interfaz visual que refleje las provincias del reino.
-2. **Proporcionar una experiencia intuitiva**: Diseñar interfaces que faciliten la gestión de tareas y espacios.
-3. **Visualizar el balance MIMO**: Mostrar gráficamente la distribución de tareas entre categorías.
-4. **Optimizar la experiencia del usuario**: Asegurar que la interacción sea fluida y satisfactoria.
-5. **Asegurar la responsividad**: Garantizar que la interfaz funcione bien en diversos dispositivos.
+El frontend está desarrollado con Spring Boot y Thymeleaf, siguiendo el patrón MVC:
 
----
+- **Controladores**: Manejan las peticiones HTTP y preparan los modelos para las vistas
+- **Servicios API**: Gestionan la comunicación con el backend REST
+- **Vistas Thymeleaf**: Plantillas HTML que renderizan la interfaz de usuario
+- **JavaScript**: Agrega interactividad y comunicación asíncrona con el backend
+- **CSS**: Implementa el tema visual MIMO con sus colores característicos
 
-## 📦 Alcance del Proyecto Frontend
+## 🎨 Tema Visual MIMO
 
-### ✔️ Incluido en el alcance
+El tema visual del frontend está basado en los colores del método MIMO:
 
-- Interfaz web completa utilizando **Thymeleaf**
-- Diseño responsivo y accesible
-- Integración con la API REST del backend
-- Visualización de tareas por categorías MIMO
-- Gestión visual de espacios
-- Formularios con validación
+- **Mírate** (Morado #614385): Para tareas de introspección y reflexión
+- **Imagina** (Dorado #F1C40F): Para tareas creativas y de planificación
+- **Muévete** (Naranja #E67E22): Para tareas de acción e implementación
+- **Ordena** (Verde #27AE60): Para tareas de organización y estructura
 
-### ❌ Fuera del alcance inicial
+Estos colores se aplican de manera consistente a través de toda la interfaz para proporcionar una experiencia coherente con el método.
 
-- Funcionalidades de edición avanzada
-- Versión para aplicaciones móviles nativas
-- Personalización avanzada por el usuario
-- Animaciones complejas
+## 🧩 Componentes Principales
 
----
+### Página Principal
 
-## 🎨 Identidad Visual
+La página principal muestra un resumen visual de:
+- Distribución de tareas por categoría MIMO
+- Lista de espacios disponibles
+- Tareas pendientes más urgentes
+- Acceso rápido a creación de nuevas tareas y espacios
 
-La interfaz implementa una identidad visual basada en:
+### Gestión de Tareas
 
-- **Paleta de colores MIMO**:
-  - **Mírate** (Morado #614385): Para tareas de reflexión y cuidado personal
-  - **Imagina** (Dorado #F1C40F): Para tareas creativas
-  - **Muévete** (Naranja #E67E22): Para actividades físicas
-  - **Ordena** (Verde #27AE60): Para organización y planificación
+El módulo de gestión de tareas permite:
+- Ver todas las tareas con filtros por categoría MIMO
+- Crear nuevas tareas asignando categoría y espacio
+- Editar tareas existentes
+- Marcar tareas como completadas
+- Eliminar tareas
 
-- **Elementos temáticos del Reino**:
-  - Los espacios se visualizan como territorios del reino
-  - Las tareas aparecen como misiones reales
-  - Los mensajes al usuario se presentan como proclamas reales
+### Gestión de Espacios
 
----
+El módulo de gestión de espacios permite:
+- Visualizar todos los espacios disponibles
+- Ver tareas asociadas a cada espacio
+- Crear nuevos espacios
+- Editar espacios existentes
+- Eliminar espacios (solo si no tienen tareas asociadas)
+
+### Comunicación con Backend
+
+La comunicación con el backend se realiza a través de:
+- Peticiones síncronas para operaciones de navegación
+- Peticiones asíncronas (AJAX) para operaciones dinámicas
+- TareaApiService: Servicio que encapsula la comunicación con endpoints de tareas
+- EspacioApiService: Servicio que encapsula la comunicación con endpoints de espacios
+
+## 📱 Responsividad
+
+El frontend está diseñado para ser completamente responsive:
+- Diseño adaptable a diferentes tamaños de pantalla
+- Menú colapsable en dispositivos móviles
+- Disposición optimizada de formularios para pantallas pequeñas
+- Experiencia de usuario consistente en desktop, tablet y móvil
+
+## 🛠️ Tecnologías Utilizadas
+
+- **Spring Boot**: Framework principal para backend de la aplicación frontend
+- **Thymeleaf**: Motor de plantillas para vistas
+- **Bootstrap**: Framework CSS para diseño responsive
+- **jQuery**: Biblioteca JavaScript para manipulación DOM y AJAX
+- **FontAwesome**: Iconos vectoriales
+- **Moment.js**: Biblioteca para manipulación de fechas
 
 ## 🔄 Integración con Backend
 
-- Comunicación con la API REST de la "Torre del Consejo" mediante peticiones HTTP
-- Procesamiento de respuestas JSON
-- Manejo de estados de carga y errores
-- Validación de datos en el cliente
+El frontend se comunica con el backend a través de la API REST:
+- URL base configurable (por defecto: http://localhost:8082/api)
+- Transformación automática entre modelos frontend y backend
+- Manejo centralizado de errores y excepciones
+- Feedback visual para operaciones exitosas y fallidas
 
----
+## 📊 Estado Actual
 
-## 👤 Usuarios Objetivo
+- **Implementación completa** de todas las funcionalidades CRUD para tareas y espacios
+- **Cobertura de pruebas** del 70.17%
+- **Tema visual MIMO** implementado al 100%
+- **Responsividad** comprobada en múltiples dispositivos
+- **Comunicación con backend** funcionando correctamente
 
-- Personas interesadas en sistemas de organización personal
-- Profesionales que buscan optimizar su gestión de tareas
-- Estudiantes que necesitan una herramienta visual para organizar su trabajo
-- Cualquier persona que desee implementar el método MIMO de manera efectiva
+## 🚀 Próximos Pasos
 
----
-
-## 💎 Valor Diferencial
-
-A diferencia de otras aplicaciones de gestión de tareas, **"Orden con MIMO"** se distingue por:
-
-1. **Diseño visualmente atractivo inspirado en el Reino MIMO**
-2. **Enfoque en la experiencia del usuario**
-3. **Representación clara de las cuatro categorías MIMO**
-4. **Simplicidad y claridad en la presentación de datos**
-
----
-
-## 📈 Criterios de Éxito
-
-- ✅ Interfaz completamente funcional y sin errores
-- ✅ 70% de cobertura de tests en el frontend
-- ✅ Código limpio siguiendo principios de diseño
-- ✅ Documentación técnica completa y actualizada
-- ✅ Experiencia de usuario intuitiva y satisfactoria
+1. **Análisis de distribución MIMO**: Visualización gráfica de la distribución de tareas
+2. **Panel de usuario personalizado**: Dashboard con métricas específicas del usuario
+3. **Optimización de rendimiento**: Mejora de tiempos de carga y respuesta
+4. **Tema oscuro**: Implementación de un modo oscuro manteniendo los colores MIMO
+5. **Funcionalidades offline**: Capacidad básica de funcionamiento sin conexión
