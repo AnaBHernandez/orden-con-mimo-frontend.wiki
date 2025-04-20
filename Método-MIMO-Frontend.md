@@ -1,119 +1,84 @@
-# Frontend - Orden con MIMO
+# 🌈 Implementación del Método MIMO en el Frontend
 
-## 📖 Visión General
+Este documento describe cómo se ha implementado visualmente el método MIMO en la interfaz de usuario del proyecto Orden con MIMO.
 
-El frontend de Orden con MIMO es una aplicación Spring Boot con Thymeleaf que proporciona la interfaz de usuario para gestionar tareas y espacios según el método MIMO. Este método, creado por Ana Belén Hernández al observar que la mayoría de las personas necesitan ayuda para ordenar sus espacios, se basa en la filosofía de que "tu casa es tu mente", conectando la organización del espacio físico con el bienestar mental.
+## 📊 Representación Visual de las Categorías MIMO
 
-## 📘 Método MIMO
+Las cuatro categorías del método MIMO se representan consistentemente a través de colores específicos:
 
-El método MIMO divide las tareas en cuatro dimensiones esenciales:
+### 🟣 Mírate (Morado #614385)
+- **Elementos visuales**:
+  - Botones con fondo morado
+  - Bordes de tarjetas en morado
+  - Iconos de introspección
+- **Indicadores**:
+  - Etiquetas de categoría con texto "Mírate"
+  - Badges morados para conteo de tareas
+  - Barras de progreso en tono morado
 
-- **Mírate** (Morado #614385): Introspección, autoconocimiento, reflexión
-- **Imagina** (Dorado #F1C40F): Creatividad, planificación, visualización
-- **Muévete** (Naranja #E67E22): Acción, implementación, movimiento
-- **Ordena** (Verde #27AE60): Estructura, mantenimiento, organización
+### 🟡 Imagina (Dorado #F1C40F)
+- **Elementos visuales**:
+  - Botones con fondo dorado
+  - Bordes de tarjetas en dorado
+  - Iconos de bombilla o ideas
+- **Indicadores**:
+  - Etiquetas de categoría con texto "Imagina"
+  - Badges dorados para conteo de tareas
+  - Barras de progreso en tono dorado
 
-## 🏛️ Arquitectura
+### 🟠 Muévete (Naranja #E67E22)
+- **Elementos visuales**:
+  - Botones con fondo naranja
+  - Bordes de tarjetas en naranja
+  - Iconos de movimiento o acción
+- **Indicadores**:
+  - Etiquetas de categoría con texto "Muévete"
+  - Badges naranjas para conteo de tareas
+  - Barras de progreso en tono naranja
 
-El frontend está estructurado siguiendo el patrón MVC:
+### 🟢 Ordena (Verde #27AE60)
+- **Elementos visuales**:
+  - Botones con fondo verde
+  - Bordes de tarjetas en verde
+  - Iconos de organización o estructura
+- **Indicadores**:
+  - Etiquetas de categoría con texto "Ordena"
+  - Badges verdes para conteo de tareas
+  - Barras de progreso en tono verde
 
-- **Controladores**: Gestionan las peticiones de los usuarios y la navegación
-- **Servicios API**: Comunican con el backend
-- **Vistas**: Plantillas Thymeleaf que muestran la interfaz de usuario
-- **Recursos estáticos**: CSS, JavaScript e imágenes
+## 🎨 Implementación del Tema MIMO
 
-## 🧩 Componentes Principales
+### CSS Base MIMO
 
-### Controladores
+El archivo `mimo-theme.css` define las variables de colores y estilos básicos:
 
-- **HomeController**: Gestiona la página principal
-- **TareaController**: Gestiona las vistas relacionadas con tareas
-- **EspacioController**: Gestiona las vistas relacionadas con espacios
+```css
+:root {
+  --mimo-mirate: #614385;
+  --mimo-imagina: #F1C40F;
+  --mimo-muevete: #E67E22;
+  --mimo-ordena: #27AE60;
+  
+  --mimo-mirate-light: #8a68b1;
+  --mimo-imagina-light: #f7dc6f;
+  --mimo-muevete-light: #f0b27a;
+  --mimo-ordena-light: #7dcea0;
+  
+  --mimo-background: #f8f9fa;
+  --mimo-text: #343a40;
+}
 
-### Servicios API
+.bg-mimo-mirate { background-color: var(--mimo-mirate); color: white; }
+.bg-mimo-imagina { background-color: var(--mimo-imagina); color: white; }
+.bg-mimo-muevete { background-color: var(--mimo-muevete); color: white; }
+.bg-mimo-ordena { background-color: var(--mimo-ordena); color: white; }
 
-- **TareaApiService**: Comunica con el backend para la gestión de tareas
-- **EspacioApiService**: Comunica con el backend para la gestión de espacios
+.text-mimo-mirate { color: var(--mimo-mirate); }
+.text-mimo-imagina { color: var(--mimo-imagina); }
+.text-mimo-muevete { color: var(--mimo-muevete); }
+.text-mimo-ordena { color: var(--mimo-ordena); }
 
-### Configuración
-
-- **ThymeleafConfig**: Configura el motor de plantillas Thymeleaf
-- **WebConfig**: Configura aspectos generales de la aplicación web
-
-## 🎨 Implementación del método MIMO
-
-### Sistema visual con los colores MIMO
-
-La aplicación utiliza consistentemente los colores originales del método para una identificación visual inmediata:
-
-- **Mírate**: Morado (#614385) - Para tareas de introspección y autoconocimiento
-- **Imagina**: Dorado (#F1C40F) - Para tareas de creatividad y visualización
-- **Muévete**: Naranja (#E67E22) - Para tareas de acción e implementación
-- **Ordena**: Verde (#27AE60) - Para tareas de estructura y mantenimiento
-
-Este sistema de colores se aplica a todos los elementos relacionados con las cuatro dimensiones, facilitando la identificación inmediata de categorías.
-
-### Gestión completa de tareas por dimensiones MIMO
-
-Se ha implementado la funcionalidad completa CRUD (Crear, Leer, Actualizar, Eliminar) para tareas, incluyendo:
-
-- Formularios de creación y edición con validación
-- Categorización según las cuatro dimensiones MIMO
-- Visualización con colores específicos según la categoría
-- Gestión de fechas límite y estados
-- Mensajes de feedback con estilo coherente
-- Confirmación antes de eliminar tareas
-
-### Gestión completa de espacios
-
-Siguiendo la filosofía de que "tu casa es tu mente", la aplicación permite la gestión completa de espacios:
-
-- Listado de todos los espacios disponibles
-- Creación y edición de espacios mediante formularios
-- Visualización de tareas asociadas a cada espacio
-- Vista detallada para cada espacio mostrando sus tareas
-- Implementación de filtros para espacios por categoría
-
-### Análisis visual de la distribución MIMO
-
-La aplicación presenta una visualización clara de cómo se distribuyen las tareas entre las cuatro dimensiones mediante:
-
-- Aplicación de colores MIMO según categoría a todos los elementos
-- Iconografía personalizada para cada categoría del método
-- Interfaz intuitiva que muestra la distribución de tareas
-
-## 🔄 Comunicación con el Backend
-
-El frontend se comunica con el backend a través de servicios API que consumen los endpoints REST. La comunicación está correctamente configurada para trabajar entre los puertos 8081 (frontend) y 8082 (backend).
-
-## 📊 Cobertura de Pruebas
-
-La cobertura general del frontend ha alcanzado el 70.17%, asegurando la calidad y robustez de la implementación.
-
-## 📱 Diseño Responsive
-
-La implementación incluye un diseño responsive completo:
-
-- Visualización adecuada en diferentes dispositivos
-- Integración de Bootstrap para mejorar la responsividad
-- Pruebas en diferentes tamaños de pantalla
-
-## 🔮 Funcionalidades planificadas
-
-Para futuras iteraciones, se planea implementar:
-
-1. **Sistema de análisis de equilibrio MIMO**: Desarrollar algoritmos que analicen la distribución de tareas entre las cuatro dimensiones y evalúen el equilibrio.
-
-2. **Sistema de recomendaciones personalizadas**: Basado en el análisis de equilibrio, ofrecer sugerencias específicas para mejorar la distribución de tareas.
-
-3. **Ejercicios de reflexión guiados**: Digitalizar ejercicios específicos para la dimensión Mírate.
-
-4. **Rituales MIMO**: Implementar un sistema de hábitos y rutinas basado en las cuatro dimensiones.
-
-## ⚙️ Configuración Técnica
-
-- **Puerto**: 8081
-- **Framework**: Spring Boot con Thymeleaf
-- **Estilos**: Bootstrap + CSS personalizado
-- **JavaScript**: Vanilla JS
-- **Gestión de dependencias**: Maven
+.border-mimo-mirate { border-color: var(--mimo-mirate) !important; }
+.border-mimo-imagina { border-color: var(--mimo-imagina) !important; }
+.border-mimo-muevete { border-color: var(--mimo-muevete) !important; }
+.border-mimo-ordena { border-color: var(--mimo-ordena) !important; }
