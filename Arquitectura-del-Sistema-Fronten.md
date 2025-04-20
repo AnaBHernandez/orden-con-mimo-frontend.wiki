@@ -1,159 +1,170 @@
-# 🏗️ Arquitectura del Sistema Fronten
+# 🏰 Planos de la Torre del Salón Real (Frontend)
 
-Este documento describe la estructura y organización del sistema tras la separación de los componentes frontend.
+Este pergamino real describe la estructura y organización del Reino MIMO tras la separación de las Torres principales.
 
----
 
-## 🌐 Estructura Global
 
-El sistema se divide en dos repositorios principales:
+## 🌐 El Gran Mapa del Reino
 
-- **Backend (Spring Boot)** 🔙: Proporciona una API REST para la gestión de tareas y espacios.
-- **Frontend (HTML/CSS/JavaScript)** 🖼️: Implementa la interfaz de usuario con una temática inspirada en el Reino MIMO.
+El Reino MIMO se divide en dos grandes torres:
 
----
+- **Torre del Consejo (Backend)** 🔙: Centro de sabiduría que proporciona decretos y servicios a través de mensajeros reales (API REST).
+- **Torre del Salón Real (Frontend)** 🖼️: La fachada visible del reino donde los ciudadanos interactúan con los servicios reales, decorada con el emblema de las cuatro provincias MIMO.
 
-## 📁 Estructura del Proyecto
 
-### Backend
 
-El backend está organizado por funcionalidades:
+## 📁 Planos de las Torres
 
-- `usuario`: Gestión de usuarios y tareas.
-- `espacio`: Entidades y lógica de negocio relacionadas con espacios.
-- `seguridad`: Configuración de seguridad y autenticación.
-- `comun`: Utilidades y componentes compartidos.
-- `config`: Configuraciones generales del sistema.
+### Torre del Consejo (Backend)
 
-### Frontend
+La Torre del Consejo está organizada por provincias y servicios:
 
-El frontend se estructura de la siguiente manera:
+- `usuario`: Registros de ciudadanos y sus misiones.
+- `espacio`: Territorios y jurisdicciones del reino.
+- `seguridad`: Guardia real y protocolos de acceso.
+- `comun`: Recursos compartidos por todas las provincias.
+- `config`: Decretos generales del reino.
 
-- `pages`: Páginas HTML según funcionalidad (tareas, espacios, etc.).
-- `assets/css`: Hojas de estilo y diseño visual (tema Reino MIMO).
-- `assets/js`: Scripts JavaScript organizados por módulo.
-- `assets/img`: Imágenes, íconos y otros recursos gráficos.
+### Torre del Salón Real (Frontend)
 
----
+La Torre del Salón Real se estructura de la siguiente manera:
 
-## 📱 Capas de la Aplicación
+- `pages`: Salones reales según función (misiones, territorios, etc.).
+- `assets/css`: Tapices y decoraciones visuales (tema Reino MIMO).
+- `assets/js`: Pergaminos mágicos (scripts) organizados por provincia.
+- `assets/img`: Emblemas, estandartes y otros símbolos del reino.
 
-### Capa de Presentación 🎨
 
-- **Frontend**: HTML, CSS y JavaScript para la interfaz de usuario.
-- **Backend**: API REST que expone los datos al frontend.
+## 📱 Niveles de la Torre del Salón Real
 
-### Capa de Servicio 💡
+### Nivel Superior - Salones Reales 🎨
 
-- Contiene la lógica de negocio.
-- Implementa servicios para la gestión de tareas y espacios.
+- **Tapices y Decoraciones**: HTML, CSS y pergaminos mágicos (JavaScript) para los salones.
+- **Ventanas al Consejo**: Vistas a la Torre del Consejo a través de mensajeros (API REST).
 
-### Capa de Persistencia 💾
+### Nivel Medio - Cámara de Audiencias 💡
 
-- Repositorios para acceso a datos.
-- Entidades JPA que representan las tablas en base de datos.
+- Contiene el protocolo real para atender peticiones de los ciudadanos.
+- Implementa ceremonias para la gestión de misiones y territorios.
 
----
+### Nivel Inferior - Archivos Reales 💾
 
-## 🔄 Comunicación entre Componentes
+- Registros para acceso a los grandes libros del reino.
+- Mapas que representan las provincias y territorios.
 
-- 📤 El frontend realiza peticiones HTTP a la API REST.
-- 📥 El backend procesa las peticiones y devuelve respuestas JSON.
-- ⚙️ Los servicios implementan la lógica de negocio.
-- 💽 Los repositorios gestionan la persistencia.
----
+
+
+## 🔄 Los Mensajeros Reales (Comunicación)
+
+- 📤 La Torre del Salón Real envía mensajeros (peticiones HTTP) a la Torre del Consejo.
+- 📥 La Torre del Consejo responde con pergaminos reales (respuestas JSON).
+- ⚙️ Los servicios implementan el protocolo real para cada petición.
+- 💽 Los archiveros mantienen actualizado el Gran Libro del Reino.
+
 
 ```
-## 📊 Diagrama de Arquitectura
-+---------------------+         +---------------------+         +------------------+
-|    FRONTEND         |         |     BACKEND         |         |    BASE DATOS    |
-| (Puerto 8081)       |  HTTP   | (Puerto 8080)       |  JPA    |                  |
-+---------------------+         +---------------------+         +------------------+
-| Thymeleaf Templates | <-----> |    API REST         | <-----> | H2 (en memoria)  |
-| HTML/CSS            |  REST   |    Spring Boot      |         |                  |
-| JavaScript          |         |    Controladores    |         |                  |
-| Bootstrap           |         |    Servicios        |         |                  |
-+---------------------+         +---------------------+         +------------------+
++-------------------------+     +-------------------------+     +---------------------+
+|    TORRE DEL SALÓN      |     |    TORRE DEL CONSEJO    |     |     GRAN ARCHIVO     |
+|       REAL (8081)       |     |         (8082)          |     |                     |
++-------------------------+     +-------------------------+     +---------------------+
+|  Tapices Mágicos        |<--->|  Mensajeros Reales      |<--->|  Libro Mágico H2     |
+|  (Thymeleaf)            | REST|  (Spring Boot)          |     |                     |
+|  Decoraciones (CSS)     |     |  Heraldos (Controladores)|    |                     |
+|  Pergaminos (JavaScript)|     |  Servicios Reales       |     |                     |
++-------------------------+     +-------------------------+     +---------------------+
 ```
-```
-📊 Diagrama de Arquitectura Detallado Fronten
-+------------------------------------------+
-|           FRONTEND (Puerto 8081)         |
-+------------------------------------------+
-|                                          |
-| +------------------+                     |
-| | Controladores    |                     |
-| | Thymeleaf        |                     |
-| |                  |                     |
-| | - HomeController |                     |
-| | - TareaController|                     |
-| | - EspacioController                    |
-| +--------+---------+                     |
-|          |                               |
-|          v                               |
-| +------------------+                     |
-| | Vistas Thymeleaf |                     |
-| |                  |                     |
-| | - index.html     |                     |
-| | - tarea/*.html   |                     |
-| | - espacio/*.html |                     |
-| +--------+---------+                     |
-|          |                               |
-|          v                               |
-| +------------------+                     |
-| | JavaScript       |                     |
-| |                  |                     |
-| | - comun/         |                     |
-| |   - app.js       |                     |
-| |   - config.js    |                     |
-| | - tarea/         |                     |
-| |   - tarea.js     |                     |
-| | - espacio/       |                     |
-| |   - espacio.js   |                     |
-| +--------+---------+                     |
-|          |                               |
-|          v                               |
-| +------------------+     +-------------+ |
-| | CSS              |     | Imágenes    | |
-| |                  |     |             | |
-| | - mimo-theme.css |     | - logo      | |
-| | - bootstrap      |     | - iconos    | |
-| +------------------+     +-------------+ |
-|                                          |
-+------------------+---------------------+-+
-                   |                     |
-                   |   HTTP Requests     |
-                   v                     v
-         +------------------+    +------------------+
-         | Puerto 8082      |    | API REST         |
-         | (Backend)        |    | Backend          |
-         +------------------+    +------------------+
+
+
+## 📊 Plano Detallado de la Torre del Salón Real
 
 ```
----
+┌──────────────────────────────────────────────┐
+│         TORRE DEL SALÓN REAL (8081)          │
+└──────────────────────────────────────────────┘
+               │
+               ▼
+┌────────────────────────────┐
+│ Heraldos Reales            │
+│ (Controladores)            │
+│  - HomeController          │
+│  - TareaController         │
+│  - EspacioController       │
+└────────────┬───────────────┘
+             │
+             ▼
+┌────────────────────────────┐
+│ Tapices Mágicos            │
+│ (Thymeleaf)                │
+│  - index.html              │
+│  - tarea/.html             │
+│  - espacio/.html           │
+└────────────┬───────────────┘
+             │
+             ▼
+┌────────────────────────────┐
+│ Pergaminos (JavaScript)    │
+│  - comun/                  │
+│    - app.js                │
+│    - config.js             │
+│  - tarea/                  │
+│    - tarea.js              │
+│  - espacio/                │
+│    - espacio.js            │
+└────────────┬───────────────┘
+             │
+             ▼
+┌────────────────────────────┐       ┌────────────────────┐
+│ Decoraciones (CSS)         │       │ Emblemas (IMG)      │
+│  - mimo-theme.css          │       │  - escudos          │
+│  - bootstrap               │       │  - insignias        │
+└────────────────────────────┘       └────────────────────┘
+```
 
-## 🌐 Endpoints de la API
+## 🌐 Rutas Reales de los Mensajeros (Endpoints)
 
-### 📋 Tareas
+### 📋 Misiones Reales (Tareas)
 
-- `GET /api/tareas`: Obtener todas las tareas.
-- `GET /api/tareas/{id}`: Obtener una tarea por ID.
-- `GET /api/tareas/categoria/{categoria}`: Obtener tareas por categoría MIMO.
-- `POST /api/tareas`: Crear una nueva tarea.
-- `PUT /api/tareas/{id}`: Actualizar una tarea existente.
-- `DELETE /api/tareas/{id}`: Eliminar una tarea.
-- `PATCH /api/tareas/{id}/completar`: Marcar una tarea como completada.
+- `GET /api/tareas`: Obtener todas las misiones del reino.
+- `GET /api/tareas/{id}`: Consultar una misión específica por su sello real.
+- `GET /api/tareas/categoria/{categoria}`: Obtener misiones por provincia MIMO.
+- `POST /api/tareas`: Crear una nueva misión real.
+- `PUT /api/tareas/{id}`: Actualizar los detalles de una misión existente.
+- `DELETE /api/tareas/{id}`: Retirar una misión del registro real.
+- `PATCH /api/tareas/{id}/completar`: Marcar una misión como cumplida.
 
-### 🏠 Espacios
+### 🏠 Territorios del Reino (Espacios)
 
-- `GET /api/espacios`: Obtener todos los espacios.
-- `GET /api/espacios/{id}`: Obtener un espacio por ID.
-- `POST /api/espacios`: Crear un nuevo espacio.
-- `PUT /api/espacios/{id}`: Actualizar un espacio.
-- `DELETE /api/espacios/{id}`: Eliminar un espacio.
-- `GET /api/espacios/{id}/tareas`: Obtener tareas asociadas a un espacio.
-- `POST /api/espacios/{id}/tareas`: Agregar una tarea a un espacio.
-
----
+- `GET /api/espacios`: Obtener un mapa de todos los territorios.
+- `GET /api/espacios/{id}`: Consultar un territorio específico por su sello real.
+- `POST /api/espacios`: Establecer un nuevo territorio en el reino.
+- `PUT /api/espacios/{id}`: Modificar los límites o características de un territorio.
+- `DELETE /api/espacios/{id}`: Retirar un territorio del mapa oficial.
+- `GET /api/espacios/{id}/tareas`: Consultar todas las misiones asignadas a un territorio.
+- `POST /api/espacios/{id}/tareas`: Asignar una nueva misión a un territorio.
 
 
+## 📜 Glosario Mágico del Reino MIMO
+
+- **Torre del Salón Real**: Frontend  
+- **Torre del Consejo**: Backend  
+- **Mensajeros Reales**: API REST  
+- **Tapices Mágicos**: Plantillas Thymeleaf  
+- **Decoraciones**: CSS  
+- **Pergaminos**: JavaScript  
+- **Heraldos**: Controladores  
+- **Misiones**: Tareas  
+- **Territorios**: Espacios  
+- **Provincias MIMO**: Categorías  
+- **Libro Mágico**: Base de datos H2
+
+```
+TORRE DEL SALÓN REAL (8081)
+        |
+        | Peticiones HTTP (Mensajeros)
+        ▼
+TORRE DEL CONSEJO (8082)
+        |
+        | Acceso a Datos (JPA)
+        ▼
+      GRAN ARCHIVO (H2)
+```
