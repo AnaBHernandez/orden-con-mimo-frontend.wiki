@@ -1,84 +1,117 @@
-# 🌈 Implementación del Método MIMO en el Frontend
+# 🌈 El Método MIMO
 
-Este documento describe cómo se ha implementado visualmente el método MIMO en la interfaz de usuario del proyecto Orden con MIMO.
+## 📘 Introducción
+El método MIMO es un sistema de organización creado por Ana Belén Hernández durante su práctica como organizadora profesional (2018-2021). Se basa en la filosofía de que "tu casa es tu mente", conectando la organización del espacio físico con el bienestar mental.
 
-## 📊 Representación Visual de las Categorías MIMO
+## 🧩 Las cuatro dimensiones MIMO
 
-Las cuatro categorías del método MIMO se representan consistentemente a través de colores específicos:
+El método MIMO divide las tareas en cuatro categorías esenciales, cada una representada por un color:
 
 ### 🟣 Mírate (Morado #614385)
-- **Elementos visuales**:
-  - Botones con fondo morado
-  - Bordes de tarjetas en morado
-  - Iconos de introspección
-- **Indicadores**:
-  - Etiquetas de categoría con texto "Mírate"
-  - Badges morados para conteo de tareas
-  - Barras de progreso en tono morado
+- **Enfoque**: Introspección, autoconocimiento, reflexión
+- **Actividades**: Meditación, autocuidado, desarrollo personal
+- **Beneficios**: Mejora del autoconocimiento y equilibrio emocional
+- **Ejemplos**: Journaling, práctica de mindfulness, terapia
 
 ### 🟡 Imagina (Dorado #F1C40F)
-- **Elementos visuales**:
-  - Botones con fondo dorado
-  - Bordes de tarjetas en dorado
-  - Iconos de bombilla o ideas
-- **Indicadores**:
-  - Etiquetas de categoría con texto "Imagina"
-  - Badges dorados para conteo de tareas
-  - Barras de progreso en tono dorado
+- **Enfoque**: Creatividad, planificación, visualización
+- **Actividades**: Brainstorming, diseño, planificación
+- **Beneficios**: Desarrollo de la creatividad y capacidad de innovación
+- **Ejemplos**: Diseñar un proyecto, planificar un viaje, crear arte
 
 ### 🟠 Muévete (Naranja #E67E22)
-- **Elementos visuales**:
-  - Botones con fondo naranja
-  - Bordes de tarjetas en naranja
-  - Iconos de movimiento o acción
-- **Indicadores**:
-  - Etiquetas de categoría con texto "Muévete"
-  - Badges naranjas para conteo de tareas
-  - Barras de progreso en tono naranja
+- **Enfoque**: Acción, implementación, movimiento
+- **Actividades**: Ejercicio, implementación de ideas, acción
+- **Beneficios**: Transformación de ideas en realidad, activación
+- **Ejemplos**: Ejercicio físico, implementar un plan, realizar tareas activas
 
 ### 🟢 Ordena (Verde #27AE60)
-- **Elementos visuales**:
-  - Botones con fondo verde
-  - Bordes de tarjetas en verde
-  - Iconos de organización o estructura
-- **Indicadores**:
-  - Etiquetas de categoría con texto "Ordena"
-  - Badges verdes para conteo de tareas
-  - Barras de progreso en tono verde
+- **Enfoque**: Organización, estructura, mantenimiento
+- **Actividades**: Limpieza, organización, administración
+- **Beneficios**: Creación de sistemas eficientes y entornos ordenados
+- **Ejemplos**: Organizar documentos, limpiar espacios, crear sistemas
 
-## 🎨 Implementación del Tema MIMO
+## 🔄 El Equilibrio MIMO
 
-### CSS Base MIMO
+El método MIMO promueve el equilibrio entre estas cuatro dimensiones. Una persona equilibrada:
 
-El archivo `mimo-theme.css` define las variables de colores y estilos básicos:
+- Se toma tiempo para la reflexión personal (Mírate)
+- Desarrolla su creatividad y planifica (Imagina)
+- Pasa a la acción e implementa sus planes (Muévete)
+- Mantiene el orden y la estructura en su vida (Ordena)
 
-```css
-:root {
-  --mimo-mirate: #614385;
-  --mimo-imagina: #F1C40F;
-  --mimo-muevete: #E67E22;
-  --mimo-ordena: #27AE60;
-  
-  --mimo-mirate-light: #8a68b1;
-  --mimo-imagina-light: #f7dc6f;
-  --mimo-muevete-light: #f0b27a;
-  --mimo-ordena-light: #7dcea0;
-  
-  --mimo-background: #f8f9fa;
-  --mimo-text: #343a40;
-}
+## 📊 Análisis de distribución MIMO
 
-.bg-mimo-mirate { background-color: var(--mimo-mirate); color: white; }
-.bg-mimo-imagina { background-color: var(--mimo-imagina); color: white; }
-.bg-mimo-muevete { background-color: var(--mimo-muevete); color: white; }
-.bg-mimo-ordena { background-color: var(--mimo-ordena); color: white; }
+Una de las herramientas del método es el análisis de la distribución de tareas entre las cuatro categorías:
 
-.text-mimo-mirate { color: var(--mimo-mirate); }
-.text-mimo-imagina { color: var(--mimo-imagina); }
-.text-mimo-muevete { color: var(--mimo-muevete); }
-.text-mimo-ordena { color: var(--mimo-ordena); }
+1. **Identificación**: Clasificar todas las tareas según las categorías MIMO
+2. **Cuantificación**: Determinar el porcentaje de tareas en cada categoría
+3. **Análisis**: Identificar categorías sobrerepresentadas o subrepresentadas
+4. **Equilibrio**: Ajustar la distribución para lograr mayor balance
 
-.border-mimo-mirate { border-color: var(--mimo-mirate) !important; }
-.border-mimo-imagina { border-color: var(--mimo-imagina) !important; }
-.border-mimo-muevete { border-color: var(--mimo-muevete) !important; }
-.border-mimo-ordena { border-color: var(--mimo-ordena) !important; }
+## 🏠 MIMO en los espacios físicos
+
+El método MIMO también se aplica a la organización de espacios físicos:
+
+- **Mírate**: Espacios para la reflexión y el descanso (dormitorio, rincón de lectura)
+- **Imagina**: Áreas de creatividad y planificación (estudio, área de proyectos)
+- **Muévete**: Zonas de actividad y ejercicio (gimnasio en casa, cocina)
+- **Ordena**: Sistemas de organización (almacenaje, archivo)
+
+## 🌟 Beneficios del Método MIMO
+
+- **Visión holística**: Integra diferentes aspectos de la vida
+- **Conciencia**: Aumenta la conciencia sobre el equilibrio personal
+- **Eficiencia**: Mejora la gestión del tiempo y los recursos
+- **Bienestar**: Promueve un estilo de vida equilibrado
+- **Claridad**: Facilita la toma de decisiones
+
+---
+
+## 🖥️ Implementación en el Frontend
+
+### 🎨 Representación Visual
+
+El frontend implementa el método MIMO a través de una cuidadosa representación visual que comunica intuitivamente las cuatro categorías:
+
+#### Sistema de Colores MIMO:
+- **Mírate**: Morado (#614385) - Color de la introspección y reflexión
+- **Imagina**: Dorado (#F1C40F) - Color de la creatividad y planificación
+- **Muévete**: Naranja (#E67E22) - Color de la acción y movimiento
+- **Ordena**: Verde (#27AE60) - Color de la organización y estructura
+
+#### Elementos Visuales por Categoría:
+- Cada tarea se muestra con el color correspondiente a su categoría
+- Bordes, iconos y elementos de acento siguen el código de colores MIMO
+- Badges y etiquetas utilizan los colores para facilitar identificación rápida
+
+#### Interfaz de Categorización:
+- Selector de categorías MIMO al crear o editar tareas
+- Vista de tareas agrupadas por categoría con los colores correspondientes
+- Filtros visuales para mostrar tareas de categorías específicas
+
+### 📊 Visualización de Datos MIMO
+
+#### Panel de Distribución:
+- Gráfico de barras mostrando la proporción de tareas en cada categoría
+- Porcentajes de distribución MIMO con los colores correspondientes
+- Indicadores visuales de balance/desbalance entre categorías
+
+#### Visualización de Espacios:
+- Espacios físicos conectados con sus tareas asociadas
+- Indicadores de qué categorías MIMO predominan en cada espacio
+- Representación visual de la filosofía "tu casa es tu mente"
+
+### 🖥️ Experiencia de Usuario MIMO
+
+#### Navegación Intuitiva:
+- Menú principal con secciones para cada categoría MIMO
+- Iconografía específica para cada dimensión del método
+- Transiciones y animaciones que refuerzan la identidad visual
+
+#### Formularios Adaptados:
+- Campos específicos para las características de cada categoría
+- Validación contextual según la categoría MIMO seleccionada
+- Sugerencias basadas en la distribución actual del usuario
+
+---
