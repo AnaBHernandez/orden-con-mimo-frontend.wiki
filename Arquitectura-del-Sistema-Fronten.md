@@ -125,7 +125,7 @@ El frontend se estructura de la siguiente manera:
                    |   HTTP Requests     |
                    v                     v
          +------------------+    +------------------+
-         | Puerto 8080      |    | API REST         |
+         | Puerto 8082      |    | API REST         |
          | (Backend)        |    | Backend          |
          +------------------+    +------------------+
 
