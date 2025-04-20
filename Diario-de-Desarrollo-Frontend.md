@@ -246,7 +246,7 @@ Cobertura frontend: [██████████░░░░░░░░░�
 📱 Implementar funcionalidad de tareas por espacio
 
 ## 📅 19 de abril de 2025
-### ✨ Logros del Día
+✨ Logros del Día
 ```diff
 + Implementación completa del listado de territorios (espacios)
 + Desarrollo de formularios para creación y edición de territorios
