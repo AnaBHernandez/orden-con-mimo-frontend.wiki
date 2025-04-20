@@ -1,8 +1,8 @@
-# 🏰 Torre del Salón Real (Frontend) - Orden con MIMO
+# Frontend - Orden con MIMO
 
 ## 📖 Visión General
 
-La Torre del Salón Real (frontend) de Orden con MIMO es una aplicación Spring Boot con Thymeleaf que proporciona la interfaz de usuario para gestionar tareas y espacios según el método MIMO. Este método, creado por Ana Belén Hernández durante su práctica como organizadora profesional (2018-2021), se basa en la filosofía de que "tu casa es tu mente", conectando la organización del espacio físico con el bienestar mental.
+El frontend de Orden con MIMO es una aplicación Spring Boot con Thymeleaf que proporciona la interfaz de usuario para gestionar tareas y espacios según el método MIMO. Este método, creado por Ana Belén Hernández al observar que la mayoría de las personas necesitan ayuda para ordenar sus espacios, se basa en la filosofía de que "tu casa es tu mente", conectando la organización del espacio físico con el bienestar mental.
 
 ## 📘 Método MIMO
 
@@ -15,10 +15,10 @@ El método MIMO divide las tareas en cuatro dimensiones esenciales:
 
 ## 🏛️ Arquitectura
 
-La Torre del Salón Real está estructurada siguiendo el patrón MVC:
+El frontend está estructurado siguiendo el patrón MVC:
 
 - **Controladores**: Gestionan las peticiones de los usuarios y la navegación
-- **Servicios API**: Comunican con la Torre del Consejo (backend)
+- **Servicios API**: Comunican con el backend
 - **Vistas**: Plantillas Thymeleaf que muestran la interfaz de usuario
 - **Recursos estáticos**: CSS, JavaScript e imágenes
 
@@ -84,7 +84,7 @@ La aplicación presenta una visualización clara de cómo se distribuyen las tar
 
 ## 🔄 Comunicación con el Backend
 
-La Torre del Salón Real se comunica con la Torre del Consejo (backend) a través de servicios API que consumen los endpoints REST. La comunicación está correctamente configurada para trabajar entre los puertos 8081 (frontend) y 8082 (backend).
+El frontend se comunica con el backend a través de servicios API que consumen los endpoints REST. La comunicación está correctamente configurada para trabajar entre los puertos 8081 (frontend) y 8082 (backend).
 
 ## 📊 Cobertura de Pruebas
 
@@ -106,7 +106,7 @@ Para futuras iteraciones, se planea implementar:
 
 2. **Sistema de recomendaciones personalizadas**: Basado en el análisis de equilibrio, ofrecer sugerencias específicas para mejorar la distribución de tareas.
 
-3. **Ejercicios de reflexión guiados**: Digitalizar los ejercicios específicos utilizados en la práctica profesional para la dimensión Mírate.
+3. **Ejercicios de reflexión guiados**: Digitalizar ejercicios específicos para la dimensión Mírate.
 
 4. **Rituales MIMO**: Implementar un sistema de hábitos y rutinas basado en las cuatro dimensiones.
 
