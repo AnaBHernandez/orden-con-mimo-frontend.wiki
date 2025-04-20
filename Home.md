@@ -9,10 +9,7 @@
  ### [Método MIMO](https://github.com/AnaBHernandez/orden-con-mimo-frontend/wiki/M%C3%A9todo-MIMO-Fronten)
 
 ### 🛠️ Documentación Técnica
-### [Arquitectura del Sistema](https://github.com/AnaBHernandez/orden-con-mimo-frontend/wiki/Arquitectura-del-Sistema-Fronten)
-
-### 📊 Gestión del Proyecto
-### [Organización en Jira]()
+### [Arquitectura del Sistema](https://github.com/AnaBHernandez/orden-con-mimo-frontend/wiki/Diario-de-Desarrollo-Fronten)
 
 ## 📝 Seguimiento
 ### [Diario de Desarrollo](https://github.com/AnaBHernandez/orden-con-mimo-frontend/wiki/Diario-de-Desarrollo-Fronten)
