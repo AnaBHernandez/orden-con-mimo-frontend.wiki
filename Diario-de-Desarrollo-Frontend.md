@@ -1,4 +1,3 @@
-dfii
 # 📘 Diario de Desarrollo Frontend
 
 Este documento registra el progreso diario y los hitos alcanzados durante el desarrollo del proyecto frontend.
@@ -31,10 +30,12 @@ Este documento registra el progreso diario y los hitos alcanzados durante el des
 + Plantillas Thymeleaf iniciales configuradas
 + Bocetos de componentes UI para gestión de tareas
 
+```
 📊 Progreso
 Sprint 1 Frontend: [███░░░░░░░░░░░░░░░] 20%
 Estructura básica: [████████░░░░░░░░░░] 40%
 Diseño visual: [██░░░░░░░░░░░░░░░░] 10%
+```
 
 ## 📅 3 de abril de 2025
 ✨ Logros del Día
@@ -53,10 +54,12 @@ Diseño visual: [██░░░░░░░░░░░░░░░░] 10%
 + Implementación inicial de páginas de tareas y espacios
 + Mejoras en la estructura HTML
 
+```
 📊 Progreso
 Sprint 1 Frontend: [████████░░░░░░░░░] 40%
 Estructura básica: [████████████░░░░░] 60%
 Diseño visual: [████░░░░░░░░░░░░░░] 20%
+```
 
 ## 📅 6 de abril de 2025
 ✨ Logros del Día
@@ -65,11 +68,13 @@ Diseño visual: [████░░░░░░░░░░░░░░] 20%
 + Integración de Bootstrap para mejorar responsividad
 + Pruebas básicas de visualización en diferentes dispositivos
 
+```
 📊 Progreso
 Sprint 1 Frontend: [████████████░░░░░] 60%
 Estructura básica: [████████████████░░] 80%
 Diseño visual: [████████░░░░░░░░░░] 40%
 Responsividad: [██████░░░░░░░░░░░░] 30%
+```
 
 ## 📅 8 de abril de 2025
 ✨ Logros del Día
@@ -78,6 +83,7 @@ Responsividad: [██████░░░░░░░░░░░░] 30%
 + Refactorización de estructura de carpetas para mejor organización
 + Revisión y mejora de la coherencia visual del tema MIMO
 
+```
 🛠️ Estructura del Frontend Actualizada
 src/
 ├── main/
@@ -107,11 +113,14 @@ src/
 │           │   └── index.html
 │           └── espacio/
 │               └── index.html
+```
 
+```
 📊 Progreso
 OCM-15 (Estructura Frontend): [████████████████████] 100%
 OCM-16 (Tema MIMO): [█████████░░░░░░░░░░] 50%
 OCM-17 (Comunicación API): [░░░░░░░░░░░░░░░░░░░░] 0%
+```
 
 📝 Próximos Pasos
 🎨 Completar implementación del tema MIMO en frontend (OCM-16)
@@ -128,6 +137,7 @@ OCM-17 (Comunicación API): [░░░░░░░░░░░░░░░░░
 + Separación correcta entre backend y frontend
 + Organización por componentes en frontend similar al backend
 
+```
 📊 Progreso
 OCM-12 (TareaRestController): [████████████████████] 100%
 OCM-13 (EspacioRestController): [████████████████████] 100%
@@ -135,6 +145,7 @@ OCM-14 (Configuración CORS): [████████████████�
 OCM-15 (Estructura Frontend): [████████████████████] 100%
 OCM-16 (Tema MIMO): [█████████░░░░░░░░░░] 50%
 OCM-17 (Comunicación API): [░░░░░░░░░░░░░░░░░░░░] 0%
+```
 
 ## 📅 12 de abril de 2025
 ✨ Logros del Día
@@ -144,15 +155,11 @@ OCM-17 (Comunicación API): [░░░░░░░░░░░░░░░░░
 + Aplicación de colores MIMO según categoría de tarea
 + Mejoras en la visualización de información de tareas
 
-🧪 Implementaciones
-✅ Configuración de comunicación con backend en puerto 8082
-✅ Implementación de manejo de respuestas JSON
-✅ Visualización de tareas con colores según categoría MIMO
-✅ Manejo básico de errores en la comunicación
-
+```
 📊 Progreso
 OCM-16 (Tema MIMO): [███████████████░░░░] 75%
 OCM-17 (Comunicación API): [████████████████████] 100% (FINALIZADA)
+```
 
 ## 📅 14 de abril de 2025
 🚨 Problema: Error al crear tareas desde la interfaz
@@ -164,9 +171,11 @@ OCM-17 (Comunicación API): [█████████████████
 🔧 Corrección de URL en comunicación (puerto 8082 en lugar de 8080)
 📊 Mejora en el manejo de errores y feedback al usuario
 
+```
 📊 Progreso
 OCM-17 (Comunicación API): [████████████████████] 100%
 OCM-26 (Integración Frontend-Backend): [███████████████░░░░] 75%
+```
 
 ## 📅 15 de abril de 2025
 ✨ Logros del Día
@@ -175,16 +184,12 @@ OCM-26 (Integración Frontend-Backend): [█████████████
 + Refinamiento de la visualización de fechas y estados
 + Implementación de mensajes de feedback para el usuario
 
-🧪 Implementaciones
-✅ Validación de campos obligatorios en formularios
-✅ Mensajes de error y éxito con estilo MIMO
-✅ Mejora en la visualización de fechas en formato amigable
-✅ Aplicación consistente de estilos según categoría MIMO
-
+```
 📊 Progreso
 OCM-21 (Gestión de tareas): [███████████████░░░░] 75%
 OCM-24 (Formularios con validación): [███████████████░░░░] 75%
 Cobertura frontend: [██████████░░░░░░░░░░] 50%
+@```
 
 ## 📅 17 de abril de 2025
 ✨ Logros del Día
@@ -194,21 +199,12 @@ Cobertura frontend: [██████████░░░░░░░░░�
 + Verificación exitosa de comunicación entre frontend (8081) y backend (8082)
 + Implementación correcta de servicio de API para tareas
 
-🧪 Cambios Implementados
-✅ Corrección de TareaControllerTest para verificar vistas y redirecciones
-✅ Actualización de TareaApiService para comunicarse con backend en puerto 8082
-✅ Implementación de mapeo de campos entre frontend (titulo) y backend (nombre)
-✅ Solución de errores en la creación y listado de tareas
-
-🔧 Problemas Resueltos
-✅ Error en tests que esperaban respuestas REST en lugar de vistas MVC
-✅ Incompatibilidad de campos entre modelos de frontend y backend
-✅ Comunicación CORS establecida correctamente entre aplicaciones
-
+```
 📊 Progreso
 Cobertura frontend: [██████████░░░░░░░░░] 44.64%
 Comunicación F/B: [████████████████████] 100%
 Frontend tareas CRUD: [██████████████░░░] 70%
+```
 
 ## 📅 18 de abril de 2025
 ✨ Logros del Día
@@ -219,24 +215,12 @@ Frontend tareas CRUD: [██████████████░░░] 70%
 + Mejora en la visualización de categorías MIMO con colores específicos
 + Aumento de cobertura de pruebas del frontend a 58.22%
 
-🧪 Cambios Implementados
-✅ Implementación de formulario de edición de tareas con validación
-✅ Implementación de confirmación antes de eliminar tareas
-✅ Mejora en la visualización de fechas límite en formato legible
-✅ Aplicación de colores MIMO según categoría de cada tarea
-✅ Implementación de pruebas para funcionalidades de edición y eliminación
-
-🔧 Problemas Resueltos
-✅ Error en la visualización de fechas límite (formato incorrecto)
-✅ Inconsistencia en la aplicación de colores MIMO según categoría
-✅ Falta de validación en formularios de tareas
-✅ Manejo incorrecto de respuestas de error desde el backend
-
+```
 📊 Progreso
 Cobertura frontend: [███████████████░░░░] 58.22%
 Frontend tareas CRUD: [████████████████████] 100%
 Tema MIMO: [███████████████░░░░] 75%
-
+```
 📝 Próximos Pasos
 📈 Aumentar cobertura de pruebas en frontend para alcanzar 70%
 🔄 Implementar gestión de espacios (listado, creación, edición, eliminación)
@@ -251,22 +235,10 @@ Tema MIMO: [███████████████░░░░] 75%
 + Visualización mejorada de tareas por espacio
 + Incremento de cobertura de pruebas del frontend a 70.17%
 
-🧪 Cambios Implementados
-✅ Desarrollo de interfaz para gestión completa de espacios
-✅ Creación de una vista detallada para cada espacio con sus tareas
-✅ Implementación de filtros para visualizar espacios por categoría
-✅ Mejora de la integración con los servicios actualizados del backend
-✅ Desarrollo de pruebas para todas las nuevas funcionalidades
-
-🎨 Mejoras Visuales
-✅ Aplicación consistente de colores MIMO en todos los elementos
-✅ Iconografía personalizada para cada categoría MIMO
-✅ Mejora en la presentación de plazos y prioridades
-✅ Implementación de notificaciones visuales mejoradas
-✅ Diseño responsive completo para diferentes dispositivos
-
+```
 📊 Progreso Final Sprint 3
 Cobertura frontend: [█████████████████░░░] 70.17%
 Gestión de espacios: [████████████████████] 100%
 Tema MIMO: [████████████████████] 100%
-dfii
+```
+
