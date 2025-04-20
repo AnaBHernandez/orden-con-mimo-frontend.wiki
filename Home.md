@@ -1,4 +1,4 @@
-## Bienvenido a la Wiki Oficial del Proyecto Orden con MIMO 📚
+[## Bienvenido a la Wiki Oficial del Proyecto Orden con MIMO 📚
 
 ### ¡Descubre toda la documentación sobre el proyecto **Orden con MIMO**, una aplicación basada en el método MIMO: **Mírate, Imagina, Muévete, Ordena**.
 
@@ -13,4 +13,4 @@
 
 ## 📝 Seguimiento
 ### [Diario de Desarrollo](https://github.com/AnaBHernandez/orden-con-mimo-frontend/wiki/Diario-de-Desarrollo-Fronten)
-### [Problemas y Soluciones](https://github.com/AnaBHernandez/orden-con-mimo-frontend/wiki/Problemas-y-Solucionesv-Fronted)
+### [Problemas y Soluciones](https://github.com/AnaBHernandez/orden-con-mimo-frontend/wiki/Problemas-y-Solucionesv-Fronted)](https://github.com/AnaBHernandez/orden-con-mimo-frontend/wiki/Problemas-y-Solucionesv-Fronted)
