@@ -2,7 +2,6 @@
 Este documento registra el progreso diario y los hitos alcanzados durante el desarrollo del proyecto frontend.
 
 ## 📅 31 de marzo de 2025
-### ✨ Logros del Día
 ```diff
 + Planificación inicial de la estructura frontend
 + Investigación de frameworks CSS para implementar tema Reino MIMO
