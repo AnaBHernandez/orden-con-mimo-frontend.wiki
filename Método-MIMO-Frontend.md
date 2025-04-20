@@ -1,89 +1,119 @@
-# Bienvenido a la Wiki del Frontend de Reino MIMO
+# 🏰 Torre del Salón Real (Frontend) - Orden con MIMO
 
-## Interfaz del método MIMO: Conectando el orden exterior e interior
+## 📖 Visión General
 
-El frontend de Reino MIMO visualiza el método MIMO, un sistema original de organización que desarrollé durante mi práctica como organizadora profesional de espacios. Esta interfaz permite a los usuarios interactuar con las cuatro dimensiones fundamentales: Mírate, Imagina, Muévete y Ordena.
+La Torre del Salón Real (frontend) de Orden con MIMO es una aplicación Spring Boot con Thymeleaf que proporciona la interfaz de usuario para gestionar tareas y espacios según el método MIMO. Este método, creado por Ana Belén Hernández durante su práctica como organizadora profesional (2018-2021), se basa en la filosofía de que "tu casa es tu mente", conectando la organización del espacio físico con el bienestar mental.
 
-### Origen del método
+## 📘 Método MIMO
 
-El método MIMO lo creé basándome en mi filosofía de que "tu casa es tu mente", conectando la organización de espacios físicos con el bienestar mental. Durante mi trabajo como organizadora profesional (2018-2021), comprobé que el desorden exterior frecuentemente refleja un desorden interior y viceversa. Aunque dejé mi práctica como organizadora profesional, la programación me ha dado la oportunidad de revivir esta metodología y compartirla con más personas.
+El método MIMO divide las tareas en cuatro dimensiones esenciales:
 
-## Las cuatro dimensiones del método MIMO
+- **Mírate** (Morado #614385): Introspección, autoconocimiento, reflexión
+- **Imagina** (Dorado #F1C40F): Creatividad, planificación, visualización
+- **Muévete** (Naranja #E67E22): Acción, implementación, movimiento
+- **Ordena** (Verde #27AE60): Estructura, mantenimiento, organización
 
-### 1. 👁️ Mírate (Morado #614385)
-**Concepto**: Introspección y autoconocimiento  
-**Aplicación original**: Ayudaba a mis clientes a reflexionar sobre sus necesidades reales, sus patrones de comportamiento y lo que realmente querían de sus espacios.  
-**En la aplicación**: Tareas de reflexión, evaluación y análisis personal.
+## 🏛️ Arquitectura
 
-### 2. 💡 Imagina (Dorado #F1C40F)
-**Concepto**: Creatividad y visualización  
-**Aplicación original**: Guiaba a mis clientes para visualizar sus espacios ideales y desarrollar planes de organización adaptados a sus necesidades.  
-**En la aplicación**: Tareas de planificación, diseño y generación de ideas.
+La Torre del Salón Real está estructurada siguiendo el patrón MVC:
 
-### 3. 🏃‍♂️ Muévete (Naranja #E67E22)
-**Concepto**: Acción e implementación  
-**Aplicación original**: Implementaba con mis clientes los planes de organización, tomando medidas concretas para transformar sus espacios.  
-**En la aplicación**: Tareas que requieren acción, implementación y movimiento.
+- **Controladores**: Gestionan las peticiones de los usuarios y la navegación
+- **Servicios API**: Comunican con la Torre del Consejo (backend)
+- **Vistas**: Plantillas Thymeleaf que muestran la interfaz de usuario
+- **Recursos estáticos**: CSS, JavaScript e imágenes
 
-### 4. 🗂️ Ordena (Verde #27AE60)
-**Concepto**: Estructura y mantenimiento  
-**Aplicación original**: Creaba sistemas de organización sostenibles y enseñaba hábitos de mantenimiento a largo plazo.  
-**En la aplicación**: Tareas de organización, clasificación y sistemas de mantenimiento.
+## 🧩 Componentes Principales
 
-## Implementación visual del método MIMO
+### Controladores
 
-### Sistema de colores MIMO
+- **HomeController**: Gestiona la página principal
+- **TareaController**: Gestiona las vistas relacionadas con tareas
+- **EspacioController**: Gestiona las vistas relacionadas con espacios
 
-La implementación visual se basa en el sistema cromático que desarrollé para el método original. Cada dimensión MIMO mantiene su color característico en toda la interfaz:
+### Servicios API
 
-- **Mírate**: Morado (#614385) - Transmite introspección y profundidad 
-- **Imagina**: Dorado (#F1C40F) - Evoca creatividad y visión
-- **Muévete**: Naranja (#E67E22) - Representa energía y acción
-- **Ordena**: Verde (#27AE60) - Simboliza crecimiento y estructura
+- **TareaApiService**: Comunica con el backend para la gestión de tareas
+- **EspacioApiService**: Comunica con el backend para la gestión de espacios
 
-Estos colores no son arbitrarios: son los que utilicé en mi práctica profesional para ayudar a mis clientes a identificar visualmente las diferentes dimensiones del método.
+### Configuración
 
-## Implementación actual de las herramientas MIMO
+- **ThymeleafConfig**: Configura el motor de plantillas Thymeleaf
+- **WebConfig**: Configura aspectos generales de la aplicación web
 
-Actualmente, el proyecto tiene implementados los siguientes componentes clave de mi método MIMO:
-
-### Gestión de tareas por dimensiones MIMO
-
-El sistema permite categorizar cada tarea según las cuatro dimensiones del método MIMO a través de un selector intuitivo que muestra las cuatro opciones: Mírate, Imagina, Muévete y Ordena. Esta categorización es fundamental para el análisis posterior del equilibrio entre dimensiones.
-
-### Análisis visual de la distribución MIMO
-
-La aplicación muestra un análisis gráfico mediante un diagrama circular que representa cómo se distribuyen las tareas entre las cuatro dimensiones. Este gráfico utiliza los colores característicos de cada dimensión y permite al usuario visualizar fácilmente si existe un desequilibrio en su enfoque.
-
-### Organización por espacios
-
-Siguiendo mi filosofía de que "tu casa es tu mente", la aplicación permite vincular tareas a espacios específicos, reflejando la conexión entre entornos físicos y mentales. El usuario puede seleccionar el espacio al que pertenece cada tarea, creando así una estructura que refleja tanto su mundo físico como mental.
+## 🎨 Implementación del método MIMO
 
 ### Sistema visual con los colores MIMO
 
-El sistema utiliza consistentemente los colores originales de mi método para una identificación visual inmediata. Esto se aplica tanto a las etiquetas de categoría como a los elementos de la interfaz relacionados con cada dimensión, facilitando la comprensión intuitiva del método.
+La aplicación utiliza consistentemente los colores originales del método para una identificación visual inmediata:
 
-### Recomendaciones basadas en el análisis MIMO
+- **Mírate**: Morado (#614385) - Para tareas de introspección y autoconocimiento
+- **Imagina**: Dorado (#F1C40F) - Para tareas de creatividad y visualización
+- **Muévete**: Naranja (#E67E22) - Para tareas de acción e implementación
+- **Ordena**: Verde (#27AE60) - Para tareas de estructura y mantenimiento
 
-La aplicación implementa un sistema de recomendaciones basado en mi experiencia como organizadora profesional. Al analizar la distribución de tareas entre las cuatro dimensiones, el sistema puede detectar desequilibrios y ofrecer sugerencias específicas para mejorar la organización del usuario.
+Este sistema de colores se aplica a todos los elementos relacionados con las cuatro dimensiones, facilitando la identificación inmediata de categorías.
 
-## Próximas implementaciones planificadas
+### Gestión completa de tareas por dimensiones MIMO
 
-Para seguir desarrollando la aplicación según mi visión original, planeo implementar las siguientes funcionalidades:
+Se ha implementado la funcionalidad completa CRUD (Crear, Leer, Actualizar, Eliminar) para tareas, incluyendo:
 
-1. **Ejercicios de reflexión guiados**: Digitalizar los ejercicios específicos que utilizaba con mis clientes para la dimensión Mírate.
-2. **Rituales MIMO**: Implementar un sistema de hábitos y rutinas regular basado en las cuatro dimensiones.
-3. **Análisis avanzado de equilibrio**: Ampliar el sistema de recomendaciones basado en patrones de tareas a lo largo del tiempo.
-4. **Herramientas de visualización espacial**: Integrar representaciones visuales de los espacios para reforzar la conexión "tu casa es tu mente".
+- Formularios de creación y edición con validación
+- Categorización según las cuatro dimensiones MIMO
+- Visualización con colores específicos según la categoría
+- Gestión de fechas límite y estados
+- Mensajes de feedback con estilo coherente
+- Confirmación antes de eliminar tareas
 
-## De la práctica profesional a la aplicación digital
+### Gestión completa de espacios
 
-Al convertirme en desarrolladora, he podido transformar mi método de organización en una aplicación digital, permitiendo que llegue a más personas. La implementación frontend traduce fielmente las herramientas visuales y técnicas que utilizaba como organizadora profesional:
+Siguiendo la filosofía de que "tu casa es tu mente", la aplicación permite la gestión completa de espacios:
 
-1. **Visualización del equilibrio MIMO**: Ayuda a los usuarios a ver cómo se distribuyen sus actividades entre las cuatro dimensiones.
-2. **Interfaz intuitiva por dimensiones**: Organiza visualmente las tareas según las cuatro categorías.
-3. **Sistema visual de colores**: Mantiene el mismo sistema cromático que empleaba en mi práctica profesional.
+- Listado de todos los espacios disponibles
+- Creación y edición de espacios mediante formularios
+- Visualización de tareas asociadas a cada espacio
+- Vista detallada para cada espacio mostrando sus tareas
+- Implementación de filtros para espacios por categoría
 
-## Visión para profesionales y particulares
+### Análisis visual de la distribución MIMO
 
-Mi objetivo es que esta aplicación sirva tanto a particulares que quieren organizar su vida como a profesionales del orden (organizadores, consultores) que podrían implementar mi método MIMO en su práctica profesional.
+La aplicación presenta una visualización clara de cómo se distribuyen las tareas entre las cuatro dimensiones mediante:
+
+- Aplicación de colores MIMO según categoría a todos los elementos
+- Iconografía personalizada para cada categoría del método
+- Interfaz intuitiva que muestra la distribución de tareas
+
+## 🔄 Comunicación con el Backend
+
+La Torre del Salón Real se comunica con la Torre del Consejo (backend) a través de servicios API que consumen los endpoints REST. La comunicación está correctamente configurada para trabajar entre los puertos 8081 (frontend) y 8082 (backend).
+
+## 📊 Cobertura de Pruebas
+
+La cobertura general del frontend ha alcanzado el 70.17%, asegurando la calidad y robustez de la implementación.
+
+## 📱 Diseño Responsive
+
+La implementación incluye un diseño responsive completo:
+
+- Visualización adecuada en diferentes dispositivos
+- Integración de Bootstrap para mejorar la responsividad
+- Pruebas en diferentes tamaños de pantalla
+
+## 🔮 Funcionalidades planificadas
+
+Para futuras iteraciones, se planea implementar:
+
+1. **Sistema de análisis de equilibrio MIMO**: Desarrollar algoritmos que analicen la distribución de tareas entre las cuatro dimensiones y evalúen el equilibrio.
+
+2. **Sistema de recomendaciones personalizadas**: Basado en el análisis de equilibrio, ofrecer sugerencias específicas para mejorar la distribución de tareas.
+
+3. **Ejercicios de reflexión guiados**: Digitalizar los ejercicios específicos utilizados en la práctica profesional para la dimensión Mírate.
+
+4. **Rituales MIMO**: Implementar un sistema de hábitos y rutinas basado en las cuatro dimensiones.
+
+## ⚙️ Configuración Técnica
+
+- **Puerto**: 8081
+- **Framework**: Spring Boot con Thymeleaf
+- **Estilos**: Bootstrap + CSS personalizado
+- **JavaScript**: Vanilla JS
+- **Gestión de dependencias**: Maven
