@@ -2,17 +2,17 @@
 
 ## 🎯 Propósito
 
-El componente frontend de **"Orden con MIMO"** representa la "Torre del Salón Real" del reino, donde los usuarios interactúan directamente con el sistema. Su propósito es proporcionar una interfaz visual atractiva e intuitiva que permita a los ciudadanos del Reino MIMO gestionar sus tareas y espacios siguiendo el método MIMO (**Mírate**, **Imagina**, **Muévete**, **Ordena**).
+El proyecto **"Orden con MIMO"** en su componente frontend (la "Torre del Salón Real" del reino) tiene como objetivo proporcionar una interfaz intuitiva y atractiva para los usuarios, facilitando la interacción con el sistema de gestión de tareas y espacios. La aplicación utiliza **HTML**, **CSS** y **JavaScript** para implementar la temática del Reino MIMO y ofrecer una experiencia de usuario envolvente.
 
 ---
 
 ## ✅ Objetivos Principales
 
-1. **Materializar la metáfora del Reino MIMO**: Crear una experiencia visual que transmita los conceptos del método mediante elementos del reino.
-2. **Facilitar la interacción con el método MIMO**: Proporcionar una interfaz clara para categorizar actividades según las cuatro provincias del reino.
-3. **Visualizar el balance**: Permitir a los usuarios ver su distribución de tareas entre las categorías MIMO.
-4. **Simplificar la gestión**: Ofrecer formularios intuitivos y flujos de trabajo claros para todas las operaciones.
-5. **Crear una experiencia inmersiva**: Utilizar elementos visuales, colores y mensajes que refuercen la narrativa del reino.
+1. **Materializar la metáfora del Reino MIMO**: Crear una interfaz visual que refleje las provincias del reino.
+2. **Proporcionar una experiencia intuitiva**: Diseñar interfaces que faciliten la gestión de tareas y espacios.
+3. **Visualizar el balance MIMO**: Mostrar gráficamente la distribución de tareas entre categorías.
+4. **Optimizar la experiencia del usuario**: Asegurar que la interacción sea fluida y satisfactoria.
+5. **Asegurar la responsividad**: Garantizar que la interfaz funcione bien en diversos dispositivos.
 
 ---
 
@@ -20,76 +20,72 @@ El componente frontend de **"Orden con MIMO"** representa la "Torre del Salón R
 
 ### ✔️ Incluido en el alcance
 
-- Interfaz completa para gestión de tareas y espacios (CRUD)
-- Tema visual basado en el Reino MIMO con colores específicos para cada categoría
-- Dashboard con visualización del balance MIMO
+- Interfaz web completa utilizando **Thymeleaf**
+- Diseño responsivo y accesible
+- Integración con la API REST del backend
+- Visualización de tareas por categorías MIMO
+- Gestión visual de espacios
 - Formularios con validación
-- Feedback visual para acciones del usuario
-- Diseño responsive para diferentes dispositivos
 
 ### ❌ Fuera del alcance inicial
 
-- Animaciones complejas
-- Modo offline
+- Funcionalidades de edición avanzada
 - Versión para aplicaciones móviles nativas
-- Personalización avanzada de la interfaz por el usuario
+- Personalización avanzada por el usuario
+- Animaciones complejas
 
 ---
 
 ## 🎨 Identidad Visual
 
-La interfaz de usuario implementa una identidad visual consistente basada en:
+La interfaz implementa una identidad visual basada en:
 
 - **Paleta de colores MIMO**:
-  - **Mírate** (Morado #614385): Representa introspección y cuidado personal
-  - **Imagina** (Dorado #F1C40F): Representa creatividad e ideas
-  - **Muévete** (Naranja #E67E22): Representa actividad física y movimiento
-  - **Ordena** (Verde #27AE60): Representa organización y planificación
+  - **Mírate** (Morado #614385): Para tareas de reflexión y cuidado personal
+  - **Imagina** (Dorado #F1C40F): Para tareas creativas
+  - **Muévete** (Naranja #E67E22): Para actividades físicas
+  - **Ordena** (Verde #27AE60): Para organización y planificación
 
-- **Metáfora del Reino**:
-  - Las categorías MIMO se representan como provincias del reino
-  - Las tareas aparecen como misiones o pergaminos reales
-  - Los espacios se visualizan como territorios a gestionar
-  - Los mensajes del sistema aparecen como proclamas reales
-
----
-
-## 💻 Tecnologías Utilizadas
-
-- **HTML5**: Estructura de páginas
-- **CSS3/Bootstrap**: Estilos y diseño responsive
-- **JavaScript**: Interactividad y comunicación con el backend
-- **Thymeleaf**: Motor de plantillas para integración con Spring Boot
-- **Fetch API**: Comunicación asíncrona con la API REST del backend
+- **Elementos temáticos del Reino**:
+  - Los espacios se visualizan como territorios del reino
+  - Las tareas aparecen como misiones reales
+  - Los mensajes al usuario se presentan como proclamas reales
 
 ---
 
 ## 🔄 Integración con Backend
 
-- Comunicación con la API REST mediante peticiones HTTP
-- Gestión de respuestas JSON
-- Manejo de errores y estados de carga
-- Validación de datos en el cliente antes de enviar al servidor
+- Comunicación con la API REST de la "Torre del Consejo" mediante peticiones HTTP
+- Procesamiento de respuestas JSON
+- Manejo de estados de carga y errores
+- Validación de datos en el cliente
+
+---
+
+## 👤 Usuarios Objetivo
+
+- Personas interesadas en sistemas de organización personal
+- Profesionales que buscan optimizar su gestión de tareas
+- Estudiantes que necesitan una herramienta visual para organizar su trabajo
+- Cualquier persona que desee implementar el método MIMO de manera efectiva
+
+---
+
+## 💎 Valor Diferencial
+
+A diferencia de otras aplicaciones de gestión de tareas, **"Orden con MIMO"** se distingue por:
+
+1. **Diseño visualmente atractivo inspirado en el Reino MIMO**
+2. **Enfoque en la experiencia del usuario**
+3. **Representación clara de las cuatro categorías MIMO**
+4. **Simplicidad y claridad en la presentación de datos**
 
 ---
 
 ## 📈 Criterios de Éxito
 
-- ✅ Implementación visual completa del tema Reino MIMO
-- ✅ Formularios funcionales para todas las operaciones CRUD
-- ✅ Navegación intuitiva entre secciones
-- ✅ Feedback claro para todas las acciones del usuario
-- ✅ Diseño responsive que funcione en diferentes dispositivos
-- ✅ Tiempo de carga optimizado
-
----
-
-## 🌟 Valor Diferencial de la Interfaz
-
-La interfaz de **"Orden con MIMO"** se distingue por:
-
-1. **Diseño temático coherente** basado en la narrativa del Reino MIMO
-2. **Uso significativo del color** para reforzar visualmente las categorías MIMO
-3. **Equilibrio entre estética y funcionalidad**
-4. **Mensajes y terminología que refuerzan la metáfora del reino**
-5. **Simplificación visual de conceptos complejos**
+- ✅ Interfaz completamente funcional y sin errores
+- ✅ 70% de cobertura de tests en el frontend
+- ✅ Código limpio siguiendo principios de diseño
+- ✅ Documentación técnica completa y actualizada
+- ✅ Experiencia de usuario intuitiva y satisfactoria
