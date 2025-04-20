@@ -120,7 +120,8 @@ Organizado en capas de presentación y funcionalidad:
 
 ## 🌐 Endpoints de la API
 
-### 📋 Gestión de Tareas
+## 📋 Gestión de Tareas
+```
 
 - `GET /api/tareas` – Obtener todas las tareas.
 - `GET /api/tareas/{id}` – Consultar una tarea específica.
@@ -129,9 +130,11 @@ Organizado en capas de presentación y funcionalidad:
 - `PUT /api/tareas/{id}` – Editar tarea existente.
 - `DELETE /api/tareas/{id}` – Eliminar tarea.
 - `PATCH /api/tareas/{id}/completar` – Marcar como completada.
+```
 
-### 🏠 Gestión de Espacios
+##  🏠 Gestión de Espacios
 
+```
 - `GET /api/espacios` – Obtener todos los espacios.
 - `GET /api/espacios/{id}` – Consultar espacio por ID.
 - `POST /api/espacios` – Crear nuevo espacio.
@@ -139,8 +142,7 @@ Organizado en capas de presentación y funcionalidad:
 - `DELETE /api/espacios/{id}` – Eliminar espacio.
 - `GET /api/espacios/{id}/tareas` – Consultar tareas de un espacio.
 - `POST /api/espacios/{id}/tareas` – Asignar tarea a un espacio.
-
----
+```
 
 ## 🔄 Flujo de Comunicación
 
