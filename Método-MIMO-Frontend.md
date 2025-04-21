@@ -1,11 +1,11 @@
 # 🌈 El Método MIMO
 
 ## 📘 Introducción
-El método MIMO es un sistema de organización creado por Ana Belén Hernández durante su práctica como organizadora profesional (2018-2021). Se basa en la filosofía de que "tu casa es tu mente", conectando la organización del espacio físico con el bienestar mental.
+El método MIMO es un sistema de organización que creé basándome en la filosofía de que "tu casa es tu mente", conectando la organización del espacio físico con el bienestar mental. He desarrollado esta metodología para ofrecer un enfoque holístico para la organización personal y el equilibrio vital.
 
 ## 🧩 Las cuatro dimensiones MIMO
 
-El método MIMO divide las tareas en cuatro categorías esenciales, cada una representada por un color:
+En mi método MIMO, dividí las tareas en cuatro categorías esenciales, cada una representada por un color que elegí cuidadosamente:
 
 ### 🟣 Mírate (Morado #614385)
 - **Enfoque**: Introspección, autoconocimiento, reflexión
@@ -33,7 +33,7 @@ El método MIMO divide las tareas en cuatro categorías esenciales, cada una rep
 
 ## 🔄 El Equilibrio MIMO
 
-El método MIMO promueve el equilibrio entre estas cuatro dimensiones. Una persona equilibrada:
+A través de mi método MIMO, promuevo el equilibrio entre estas cuatro dimensiones. Mi filosofía sostiene que una persona equilibrada:
 
 - Se toma tiempo para la reflexión personal (Mírate)
 - Desarrolla su creatividad y planifica (Imagina)
@@ -42,7 +42,7 @@ El método MIMO promueve el equilibrio entre estas cuatro dimensiones. Una perso
 
 ## 📊 Análisis de distribución MIMO
 
-Una de las herramientas del método es el análisis de la distribución de tareas entre las cuatro categorías:
+Una de las herramientas que diseñé para mi método es el análisis de la distribución de tareas entre las cuatro categorías:
 
 1. **Identificación**: Clasificar todas las tareas según las categorías MIMO
 2. **Cuantificación**: Determinar el porcentaje de tareas en cada categoría
@@ -51,7 +51,7 @@ Una de las herramientas del método es el análisis de la distribución de tarea
 
 ## 🏠 MIMO en los espacios físicos
 
-El método MIMO también se aplica a la organización de espacios físicos:
+Mi método MIMO también se aplica a la organización de espacios físicos:
 
 - **Mírate**: Espacios para la reflexión y el descanso (dormitorio, rincón de lectura)
 - **Imagina**: Áreas de creatividad y planificación (estudio, área de proyectos)
@@ -72,13 +72,13 @@ El método MIMO también se aplica a la organización de espacios físicos:
 
 ### 🎨 Representación Visual
 
-El frontend implementa el método MIMO a través de una cuidadosa representación visual que comunica intuitivamente las cuatro categorías:
+En el frontend he implementado mi método MIMO a través de una cuidadosa representación visual que comunica intuitivamente las cuatro categorías:
 
 #### Sistema de Colores MIMO:
-- **Mírate**: Morado (#614385) - Color de la introspección y reflexión
-- **Imagina**: Dorado (#F1C40F) - Color de la creatividad y planificación
-- **Muévete**: Naranja (#E67E22) - Color de la acción y movimiento
-- **Ordena**: Verde (#27AE60) - Color de la organización y estructura
+- **Mírate**: Morado (#614385) - Color que elegí para la introspección y reflexión
+- **Imagina**: Dorado (#F1C40F) - Color que seleccioné para la creatividad y planificación
+- **Muévete**: Naranja (#E67E22) - Color que asigné a la acción y movimiento
+- **Ordena**: Verde (#27AE60) - Color que designé para la organización y estructura
 
 #### Elementos Visuales por Categoría:
 - Cada tarea se muestra con el color correspondiente a su categoría
@@ -100,7 +100,7 @@ El frontend implementa el método MIMO a través de una cuidadosa representació
 #### Visualización de Espacios:
 - Espacios físicos conectados con sus tareas asociadas
 - Indicadores de qué categorías MIMO predominan en cada espacio
-- Representación visual de la filosofía "tu casa es tu mente"
+- Representación visual de mi filosofía "tu casa es tu mente"
 
 ### 🖥️ Experiencia de Usuario MIMO
 
