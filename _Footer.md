@@ -51,4 +51,30 @@ El sistema backend organiza la lógica MIMO en capas bien definidas:
 
 | Pilar     | Categoría  | Lógica Implementada                      |
 |-----------|------------|------------------------------------------|
-| 🪞 **Mírate**
+| 🪞 **Mírate**   | `MIRATE`   | APIs para introspección personal        |
+| 💡 **Imagina**  | `IMAGINA`  | Servicios para ideas y planificación    |
+| 🏃 **Muévete**  | `MUEVETE`  | Seguimiento de tareas y recordatorios   |
+| 🧩 **Ordena**   | `ORDENA`   | Priorización y organización estructural |
+
+> 🧱 Entidades, repositorios y servicios reflejan esta arquitectura de forma coherente.
+
+== 📑 Contenido de la Wiki Backend ==
+
+=== 🔍 Visión General ===
+* [[Visión General del Proyecto Backend]]
+* [[Método MIMO Backend]]
+
+=== 🛠️ Documentación Técnica ===
+* [[Arquitectura del Sistema Backend]]
+* [[API REST Documentation]]
+
+=== 🔄 Actualización Técnica – 22 abril 2025 ===
+
+✅ **Verificación del endpoint de creación de tareas**  
+- ✅ `POST /api/tareas` funcional  
+- 🔁 CRUD funciona correctamente  
+- 🧾 Mapeo de campos `titulo` → `nombre` validado
+
+=== 📝 Seguimiento ===
+* [[Diario de Desarrollo Backend]]
+* [[Problemas y Soluciones Backend]]
